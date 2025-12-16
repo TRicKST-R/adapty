@@ -1,0 +1,217 @@
+[
+  {
+    "section_name": "Header (Навигационная панель)",
+    "text": "Adapty Product Solution Pricing Blog Log in Sign up Contact sales English",
+    "links": [
+      "https://adapty.io/product",
+      "https://adapty.io/solutions",
+      "https://adapty.io/pricing",
+      "https://adapty.io/blog",
+      "https://app.adapty.io/login",
+      "https://app.adapty.io/register",
+      "https://adapty.io/contact"
+    ],
+    "images": [
+      "https://adapty.io/static/media/adapty-logo.svg"
+    ],
+    "structure_description": "Горизонтальная навигационная панель, закрепленная в верхней части экрана. Слева расположен логотип компании. В центре находятся пункты меню (Product, Solution, Pricing, Blog). Справа расположены кнопки входа, регистрации и выбора языка."
+  },
+  {
+    "section_name": "Hero Section (Первый экран)",
+    "text": "Revenue management for in-app purchases. Save months on integrating subscriptions and double your app revenue with paywall management. Book a demo. Trusted by 15,000+ apps and the world's largest app publishers.",
+    "links": [
+      "https://adapty.io/schedule-demo"
+    ],
+    "images": [
+      "https://adapty.io/static/images/hero-dashboard-preview.png"
+    ],
+    "structure_description": "Центральный блок с крупным заголовком и подзаголовком, описывающим основную ценность продукта. Под текстом расположена кнопка призыва к действию (CTA). Справа (или по центру в зависимости от ширины экрана) находится крупное изображение или визуализация интерфейса панели управления."
+  },
+  {
+    "section_name": "Trust Bar (Логотипы клиентов)",
+    "text": "Feeld, Bumble, Weewoo, AppNation, Almus, Impala Studios, HUBX",
+    "links": [],
+    "images": [
+      "Logos of Feeld, Bumble, Weewoo, AppNation, etc."
+    ],
+    "structure_description": "Горизонтальная полоса с логотипами компаний-клиентов, расположенных в ряд. Логотипы монохромные или приглушенные, чтобы не отвлекать внимание."
+  },
+  {
+    "section_name": "Value Proposition Grid (Роли и Функции)",
+    "text": "Help your team run the mobile subscription business. Faster and cheaper. For developers: Subscriptions SDK, Refund Saver, Remote config, Fallback paywalls. For app owners: Revenue analytics, LTV analytics, AI LTV and revenue predictions. For marketers: A/B testing, No-code Builder, Localizations, Targeting.",
+    "links": [
+      "https://adapty.io/for-developers",
+      "https://adapty.io/for-app-owners",
+      "https://adapty.io/for-marketers"
+    ],
+    "images": [],
+    "structure_description": "Сетка из трех карточек, каждая из которых ориентирована на конкретную роль (Разработчики, Владельцы приложений, Маркетологи). В каждой карточке есть заголовок и список ключевых функций в виде маркированного списка."
+  },
+  {
+    "section_name": "Statistics (Статистика)",
+    "text": "Adapty processes subscription revenue with the industry's highest SLA Rate. $0B tracked revenue. 99.99% historical uptime. 1B users served. 22B API calls / month.",
+    "links": [],
+    "images": [],
+    "structure_description": "Горизонтальный блок с крупными цифрами (метриками) и подписями к ним, демонстрирующими масштаб и надежность платформы."
+  },
+  {
+    "section_name": "Integration & Code (Интеграция)",
+    "text": "Integrate in-app purchases with a few lines of code. Integrate IAPs within a few hours without server coding. Adapty handles the correct subscription state... Make subscriptions easy. “Adapty SDK made integrating in-app purchases a walk in the park...” - Magnus Olafsson, CTO at Smitten. Swift, Kotlin, React Native, Flutter, Unity. 100% Open Source. Go to GitHub.",
+    "links": [
+      "https://github.com/adaptyteam"
+    ],
+    "images": [
+      "Photo of Magnus Olafsson",
+      "Icons for Swift, Kotlin, React Native, etc."
+    ],
+    "structure_description": "Двухколоночная структура. С одной стороны (обычно слева) — текстовое описание простоты интеграции и цитата клиента. С другой стороны — интерактивный блок с примерами кода, переключаемыми вкладками для разных языков программирования (Swift, Kotlin и т.д.)."
+  },
+  {
+    "section_name": "SDK Platforms (Поддерживаемые платформы)",
+    "text": "Get the SDK for your platform. Swift SDK, Kotlin SDK, React Native SDK, Unity SDK, Flutter SDK, Capacitor SDK, KMP SDK, FlutterFlow, Web API, Stripe.",
+    "links": [
+      "https://adapty.io/docs/ios-installation",
+      "https://adapty.io/docs/android-installation",
+      "https://adapty.io/docs/react-native-installation"
+    ],
+    "images": [
+      "Icons for all supported platforms"
+    ],
+    "structure_description": "Сетка или список иконок с названиями платформ, для которых доступен SDK. Каждый элемент является ссылкой на документацию."
+  },
+  {
+    "section_name": "Feature: Paywall Management (Управление пейволлами)",
+    "text": "Increase subscription revenue without app releases. Manage, target, localize and personalize paywalls without leaving your browser. “Whether it's A/B testing paywalls, predicting LTV... Adapty is the ultimate toolkit...” - Ilgar Tali, Founder Smartist.",
+    "links": [],
+    "images": [
+      "Dashboard screenshot showing paywall editing",
+      "Photo of Ilgar Tali"
+    ],
+    "structure_description": "Блок, посвященный конкретной функции. Заголовок и описание слева/справа, рядом скриншот интерфейса продукта и цитата пользователя под текстом."
+  },
+  {
+    "section_name": "Feature: Refund Saver (Защита от возвратов)",
+    "text": "Cut refund rate by 40%. Stop losing revenue on refunds – Adapty automatically shares user activity data with Apple... Set up Refund Saver. “I never thought that doing something about refunds could make such a difference...” - Berk Çağatay Albayrak, Fotorama.",
+    "links": [
+      "https://adapty.io/refund-saver"
+    ],
+    "images": [
+      "Illustration of refund statistics",
+      "Photo of Berk Çağatay Albayrak"
+    ],
+    "structure_description": "Аналогичный предыдущему функциональный блок, но с зеркальным расположением контента (текст/изображение). Включает CTA кнопку."
+  },
+  {
+    "section_name": "Feature: Analytics (Аналитика)",
+    "text": "Know your subscription numbers at any moment. Measure your in-app economy from trials to refunds with a ready-to-go, real-time subscription BI. See subscription BI. “Adapty's analytics provides invaluable insights...” - Nikolay Chebotarev, Head of UA at Moonly.app.",
+    "links": [
+      "https://adapty.io/analytics"
+    ],
+    "images": [
+      "Analytics dashboard screenshot",
+      "Photo of Nikolay Chebotarev"
+    ],
+    "structure_description": "Функциональный блок с описанием аналитических возможностей, сопровождаемый изображением графиков и отзывом клиента."
+  },
+  {
+    "section_name": "Feature: Paywall Builder (Конструктор пейволлов)",
+    "text": "No-code paywall builder. Build beautiful native paywalls for iOS, Android, Flutter, and React Native without a dev team. Create paywalls within minutes. “Adapty's Paywall Builder and A/B testing tools paired together are a game changer...” - Mike McSweeney, Moodworks Inc.",
+    "links": [
+      "https://adapty.io/paywall-builder"
+    ],
+    "images": [
+      "Paywall builder interface visual",
+      "Photo of Mike McSweeney"
+    ],
+    "structure_description": "Блок, описывающий no-code инструмент. Акцент на визуальную составляющую конструктора через изображение интерфейса."
+  },
+  {
+    "section_name": "Feature: Web Funnels (Веб-воронки)",
+    "text": "Boost app revenue fast with web funnels. Build and launch web-to-app funnels, integrate payments... Explore FunnelFox.",
+    "links": [
+      "https://funnelfox.io/"
+    ],
+    "images": [
+      "FunnelFox logo or interface snippet"
+    ],
+    "structure_description": "Более компактный блок или баннер, представляющий дополнительный продукт или функцию (FunnelFox) с кнопкой перехода."
+  },
+  {
+    "section_name": "Integrations (Интеграции)",
+    "text": "Sync purchase data with other services. Forward subscription events to analytics and attribution services without coding. Explore integrations. “They have a great external API that makes it easy to pass related events...” - Chris Bick, Founder Bickster. Adapty, Airbridge, Adjust, Amazon S3, Amplitude, Apple Ads, AppsFlyer, AppMetrica, Braze, Facebook Ads, Firebase, Google Analytics, Mixpanel, OneSignal, PostHog, Pushwoosh, RevenueCat, Singular, SplitMetrics, Stripe.",
+    "links": [
+      "https://adapty.io/integrations"
+    ],
+    "images": [
+      "Grid of partner logos (Amplitude, Mixpanel, etc.)",
+      "Photo of Chris Bick"
+    ],
+    "structure_description": "Блок состоит из текстового описания, за которым следует плотная сетка логотипов интегрируемых сервисов. Внизу или сбоку расположен отзыв клиента."
+  },
+  {
+    "section_name": "Detailed Testimonials (Отзывы)",
+    "text": "Developer from all kind of apps move to Adapty to grow their revenue. Cem Ortabas (HubX): 'Migrating off RevenueCat was not an easy decision...'. Chris Bick (Bickster): 'We've been working with Adapty since 2021...'. Yalçın Özdemir (AppNation): 'We chose Adapty for its powerful paywall A/B testing...'. Kyle Smith (Smitten): 'Adapty's platform makes it easy...'. Roi Mulia (SocialKit): 'We've tested more than three hundred paywalls...'.",
+    "links": [],
+    "images": [
+      "Photos of all quoted founders/managers"
+    ],
+    "structure_description": "Слайдер (карусель) или сетка с развернутыми текстовыми отзывами клиентов. Каждый отзыв содержит текст, имя автора, должность и название компании."
+  },
+  {
+    "section_name": "Enterprise & Security (Безопасность)",
+    "text": "Enterprise-grade platform. Secure: SOC2 verified. Encrypted. 24/7 global fraud monitoring. Reliable: 99.99% SLA. Over $500M/year processed. Responsive: Dedicated customer success manager. Direct communication via Slack. Live chat.",
+    "links": [],
+    "images": [
+      "SOC2 Badge"
+    ],
+    "structure_description": "Информационный блок, разделенный на три колонки (Secure, Reliable, Responsive), перечисляющий преимущества для крупных клиентов."
+  },
+  {
+    "section_name": "Awards (Награды G2)",
+    "text": "Trusted for usability and customer service. Based on 500+ reviews. G2 Award: Best Results, High Performer, Best Usability, Best Relationship, Most Implementable (Winter 2025).",
+    "links": [
+      "https://www.g2.com/products/adapty/reviews"
+    ],
+    "images": [
+      "Row of G2 Badges"
+    ],
+    "structure_description": "Ряд значков-наград от платформы G2, расположенных горизонтально по центру."
+  },
+  {
+    "section_name": "Case Studies (Кейсы)",
+    "text": "Read the real cases of our customers. Productivity App: +50% in total revenue. Text on Pic: Over 30% MRR growth. Secret app: +102% ARPU growth. Going Merry: 5x MRR growth. Shmoody: ARR scaled from $0 to $2M. Lively: Refund rate dropped by 83%. Glam AI: ROAS 108%. Pepapp: 400% ROI. Fotorama: Refund rate dropped 40%. Read all cases.",
+    "links": [
+      "https://adapty.io/blog/category/case-studies/"
+    ],
+    "images": [
+      "Thumbnails for each case study"
+    ],
+    "structure_description": "Сетка карточек (Grid layout). Каждая карточка содержит логотип или иконку приложения, ключевую метрику успеха (жирным шрифтом) и краткое название кейса. Внизу блока кнопка для просмотра всех кейсов."
+  },
+  {
+    "section_name": "Pre-Footer CTA (Призыв к действию)",
+    "text": "Get started today or schedule a demo for your personal onboarding. Start for free. Schedule a demo.",
+    "links": [
+      "https://app.adapty.io/register",
+      "https://adapty.io/schedule-demo"
+    ],
+    "images": [],
+    "structure_description": "Финальный блок перед подвалом сайта. Крупный заголовок по центру, под ним две основные кнопки (одна акцентная, вторая второстепенная)."
+  },
+  {
+    "section_name": "Footer (Подвал)",
+    "text": "Adapty. Product: Paywall builder, A/B testing... Infrastructure: Subscription SDK... Resources: Blog, Ebooks... Analytics... Company: About us, Contact us, Careers, Terms, Privacy policy... © 2025 Adapty Tech Inc.",
+    "links": [
+      "https://adapty.io/paywall-builder",
+      "https://adapty.io/ab-testing",
+      "https://adapty.io/blog",
+      "https://adapty.io/about",
+      "https://adapty.io/terms",
+      "https://adapty.io/privacy"
+    ],
+    "images": [
+      "Social media icons (Twitter, LinkedIn, etc.)"
+    ],
+    "structure_description": "Многоколоночный список ссылок, сгруппированных по категориям (Product, Resources, Company и т.д.). В нижней части находится копирайт, ссылки на юридические документы и иконки социальных сетей."
+  }
+]
